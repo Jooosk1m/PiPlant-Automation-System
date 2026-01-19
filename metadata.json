@@ -1,0 +1,7 @@
+{
+  "name": "FloraGuard AI - Plant Health Monitor",
+  "description": "A sophisticated plant health monitoring system using computer vision and AI to detect diseases, nutrient deficiencies, and provide actionable recovery steps.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
