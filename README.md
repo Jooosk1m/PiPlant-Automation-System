@@ -44,3 +44,13 @@ PiPlant is an automated greenhouse management system built on a **Raspberry Pi 4
    ```bash
    git clone [https://github.com/Jooosk1m/PiPlant-Automation-System.git](https://github.com/Jooosk1m/PiPlant-Automation-System.git)
    cd PiPlant-Automation-System
+
+cd backend
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+python app.py
+
+cd ../frontend
+npm install
+npm run build
